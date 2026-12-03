@@ -5,9 +5,11 @@ font-family: Arial, sans-serif;
 text-align: center;
 margin-left: 200px;
 }
+
 h1 {
 color: red;
 }
+
 .sidebar {
 width: 200px;
 height: 100%;
@@ -17,14 +19,39 @@ top: 0;
 left: 0;
 padding-top: 20px;
 }
+
 .sidebar a {
 display: block;
 color: white;
 padding: 15px;
 text-decoration: none;
 }
+
 .sidebar a:hover {
 background-color: red;
 }
 
+img {
+max-width: 100%;
+height: auto;
+}
 
+.sidebar a:focus {
+outline: 2px solid white;
+}
+
+@media screen and (max-width: 600px) {
+.sidebar {
+width: 100%;
+height: auto;
+position: relative;
+}
+
+.sidebar a {
+display: inline-block;
+}
+
+body {
+margin-left: 0;
+}
+}
